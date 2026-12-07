@@ -1,0 +1,5 @@
+series,observations,mean_actual,model_mae,baseline_mae,most_frequent_peak_hour,largest_positive_forecast_residual
+602,2208,2850.3,401.31,441.59,16,5841.1
+607,2208,3101.4,348.47,374.03,16,2224.4
+610,2208,4076.8,531.48,614.27,17,7067
+611,2208,5523.5,555.86,602.82,17,4085.3

@@ -1,0 +1,14 @@
+{
+  "mode": "transit",
+  "title": "Public Transit Ridership & Bottleneck Monitor",
+  "decision": "Station managers can compare forecast demand and unusual ridership spikes across four NYC station complexes.",
+  "source": "https://data.ny.gov/Transportation/MTA-Subway-Hourly-Ridership-2020-2024/wujg-7c2s",
+  "files": [
+    "transit.csv"
+  ],
+  "limits": [
+    "Full 2024, four station complex IDs (602, 607, 610, 611), local clock as published. Data cover counted or estimated entries, not platforms, crowding or train capacity.",
+    "Quarter 4 is held out. Local-clock repeated fall-back hour is combined by the aggregate source query; spring-forward creates a gap. Missing lag timestamps are never imputed as zero.",
+    "Training station 90th-percentile predictions flag peak review. The largest positive residual flags a candidate anomaly, not confirmed disruption; use turnstile and operations logs before action."
+  ]
+}

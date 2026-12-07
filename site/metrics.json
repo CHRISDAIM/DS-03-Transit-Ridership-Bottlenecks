@@ -1,0 +1,36 @@
+{
+  "metric": "MAE (lower is better)",
+  "baseline": "lag 168 time steps",
+  "scores": {
+    "model": {
+      "mae": 459.27871524999694,
+      "wape": 0.11812719685601315,
+      "peak_f1": 0.8568927789934354
+    },
+    "baseline": {
+      "mae": 508.177196557971,
+      "wape": 0.13070396197843556,
+      "peak_f1": 0.8399113082039912
+    }
+  },
+  "model_minus_baseline_mae_95pct_circular_block_bootstrap": [
+    -129.08167303939015,
+    4.7974235781612835
+  ],
+  "weather_lag24_used": false,
+  "observed_mae_by_calendar_month": {
+    "2024-10": 296.58526818147664,
+    "2024-11": 483.07919093670046,
+    "2024-12": 598.93944391203
+  },
+  "train_rows": 25624,
+  "test_rows": 8832,
+  "train_first": "2024-01-08 00:00:00",
+  "train_last": "2024-09-30 23:00:00",
+  "test_first": "2024-10-01 00:00:00",
+  "test_last": "2024-12-31 23:00:00",
+  "unique_series": 4,
+  "source_sha256": {
+    "transit.csv": "f9bb993b1c98fa48c5e6100e575b1932e2818bc5ce13fe53678a4769b53f5e63"
+  }
+}
